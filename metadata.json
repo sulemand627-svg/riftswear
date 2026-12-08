@@ -1,0 +1,6 @@
+{
+  "name": "FORGED — Performance Compression Gymwear",
+  "description": "Cinematic luxury gymwear storefront featuring the FORGED Pro Compression Series in Obsidian Black, Slate Grey, Olive Green, Midnight Blue, and Chalk White.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
